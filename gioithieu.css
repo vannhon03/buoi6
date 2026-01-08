@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background: #0078FF; 
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 10px;
+    float: right;
+}
+.main {
+    display: flex;
+    padding: 40px 30px; 
+}
+.leftsidebar {
+    background-color:white;
+    width: 55%;
+    float: left;
+    text-align: left;
+    font-size: 20px;
+}
+.leftsidebar button {
+    background: #007bff; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-family: Arial;
+}
+.content {
+    position: relative;
+    background-color: white;
+    width: 45%;
+    text-align: left;
+    border: 1px solid #ccc;
+    padding: 50px;
+    margin: 20px;
+    border-radius: 5px;
+} 
+.card {
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    padding: 35px 20px;
+    background: white;
+}
+.hot-tag {  
+    position: absolute;
+    top: 1px;
+    right:1px;
+    background: red;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Arial;
+    padding: 3px 8px;
+}
+.features {
+    background-color: rgb(226, 226, 226);
+    text-align: left;
+    padding: 30px;
+}
+
+.features h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.feature-list {
+    display: flex;
+    
+    justify-content: flex-start;
+    gap:80px; 
+}
+
+.feature-left {
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px;
+    width: 35%; 
+}
+.feature-right {
+    width: 40%;
+}
+
+
+.teachers {
+    text-align: left;
+    padding: 40px 30px;
+    background: #f8f8f8;
+}
+
+.teachers h2 {
+    font-size: 26px;
+}
+
+.footer {
+    background: white;
+    color: black;
+    text-align: left;
+    padding: 15px;
+    font-size: 14px;
+}
+.teachers button {
+    background: #007bff; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-size: 15px;
+    font-family: Arial;
+}
+.features h2 {
+    font-size: 26px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 40px;
+
+}
+
+
+    

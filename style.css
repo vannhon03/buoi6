@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.header {
+    background-color: blue;
+    position: relative;
+   
+}
+#logo {
+    color: white;
+    padding: 20px;
+    font-size: 50px;
+    width: 25%;
+
+}
+.menu {
+    background-color: red;
+    text-align: center;
+    padding: 10px ;
+}
+.menu >a {
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 20px;
+    display: inline;
+}
+.main {
+    width:  100%;
+    float: left;
+}
+.leftsidebar {
+    background-color:white;
+    width: 25%;
+    float: left;
+    text-align: left
+}
+.content {
+    background-color: white;
+    float: right;
+    width: 75%;
+    text-align: left;
+}
+.footer {
+    background-color: chocolate;
+    text-align: center;
+}
+#login {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: solid 3px;
+    padding: 20px;
+    border-color: white;
+}
+.sidebar-item {
+    background: white;
+    border: 1px solid gray;
+    margin-bottom: 10px;
+    padding: 10px;
+    display: block; 
+    text-decoration: none; 
+    color: black; 
+}
+.card{
+    position: relative; /* để đặt HOT bên trong card */
+    background-color: white;
+    border: 3px solid #ccc;
+    padding: 15px;
+    margin: 15px;
+    border-radius: 5px;
+}
+.card p{
+    text-indent: 30px;
+    text-align: justify;
+    line-height: 1.5;
+    font-family: Arial;
+}
+.card button {
+    background: #007bff; 
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-family: Arial;
+}
+.hot-tag {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: red;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: Arial;
+    padding: 3px 8px;
+    border-radius: 4px;
+}
+
+
+
+
